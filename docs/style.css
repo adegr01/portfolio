@@ -49,6 +49,14 @@ body#about {
     font-size: 20px;
 }
 
+body#text_analysis {
+    
+    background-color:#fccfd6;
+    font-family:"Comic Sans MS";
+    color: #0e011b;
+    font-size: 20px;
+}
+
 div.side-by-side {
     display: flex;
   
