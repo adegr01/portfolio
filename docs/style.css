@@ -57,6 +57,16 @@ body#text_analysis {
     font-size: 20px;
 }
 
+body#game_analysis {
+    
+    background-color:#6c7477;
+    color: #f89c7b;
+    font-size: 20px;
+    font-family:"Comic Sans MS";
+}
+
+
+
 div.side-by-side {
     display: flex;
   
